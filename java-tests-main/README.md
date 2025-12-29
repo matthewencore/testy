@@ -207,5 +207,4 @@ mobile.app.activity=org.wikipedia.main.MainActivity
 
 ---
 
-**Автор**: n1str  
-**Версия**: 1.0.0  
+
