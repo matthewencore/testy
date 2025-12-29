@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Wikipedia Automated Testing Suite" parallel="false" verbose="1">
+    
+    <test name="Web Tests - Wikipedia" group-by-instances="true">
+        <groups>
+            <run>
+                <include name="web"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="ru.n1str.tests.web.WikipediaWebTests"/>
+        </classes>
+    </test>
+
+    <test name="Mobile Tests - Wikipedia App" group-by-instances="true">
+        <groups>
+            <run>
+                <include name="mobile"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="ru.n1str.tests.mobile.WikipediaMobileAppTests"/>
+        </classes>
+    </test>
+    
+</suite>
+
